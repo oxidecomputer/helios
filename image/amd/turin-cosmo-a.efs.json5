@@ -53,7 +53,7 @@
         },
         {
           source: {
-            BlobFile: "TypeId0x208_SmuFirmware_BRHDense.ecsbin"
+            BlobFile: "TypeId0x08_SmuFirmware_breithorn_dense.csbin"
           },
           target: {
             type: "SmuOffChipFirmware8",
@@ -147,7 +147,7 @@
         },
         {
           source: {
-            BlobFile: "TypeId0x22A_SmuFirmware_BRHDense.ecsbin"
+            BlobFile: "TypeId0x2A_SmuFirmware_breithorn_dense.csbin"
           },
           target: {
             type: "Mp5Firmware",
