@@ -27,13 +27,11 @@
         { "t": "remove_files", "dir": "/etc/net-snmp" },
 
         { "t": "remove_files", "dir": "/usr/bin/i386" },
-        { "t": "remove_files", "dir": "/platform/i86xpv" },
 
         { "t": "remove_files", "pattern": "*.a" },
 
         { "t": "remove_files", "dir": "/boot" },
         { "t": "remove_files", "dir": "/platform/i86pc" },
-        { "t": "remove_files", "dir": "/usr/platform/i86xpv" },
         { "t": "remove_files", "dir": "/usr/platform/i86pc" },
 
         { "t": "remove_files", "file": "/kernel/misc/amd64/acpica" },
