@@ -442,15 +442,6 @@
         },
         {
           source: {
-            BlobFile: "TypeId0xA0_S3Image_BRH_B1.sbin"
-          },
-          target: {
-            type: "S3Image",
-            instance: 5
-          }
-        },
-        {
-          source: {
             BlobFile: "TypeId0xA0_S3Image_BRH_C1.sbin"
           },
           target: {
@@ -3157,6 +3148,110 @@
                   header: {
                     group_id: 5892,
                     entry_id: 137,
+                    instance_id: 386,
+                    context_type: "Struct",
+                    context_format: "Raw",
+                    unit_size: 0,
+                    priority_mask: {
+                      normal: true
+                    },
+                    key_size: 0,
+                    key_pos: 0,
+                    board_instance_mask: 65535
+                  },
+                  RdimmDdr5BusElement: [
+                    {
+                      header: {
+                        total_size: 12,
+                        target_memclk: 3200,
+                        dimm_slots_per_channel: 1,
+                        dimm0_rank_bitmap: 4,
+                        dimm1_rank_bitmap: 1,
+                        sdram_io_width_bitmap: 1
+                      },
+                      payload: {
+                        total_size: 124,
+                        ca_timing_mode: 1,
+                        dimm0_rttnomwr: 0,
+                        dimm0_rttnomrd: 40,
+                        dimm0_rttwr: 120,
+                        dimm0_rttpack: 40,
+                        dimm0_dqs_rttpark: 60,
+                        dimm1_rttnomwr: 0,
+                        dimm1_rttnomrd: 0,
+                        dimm1_rttwr: 0,
+                        dimm1_rttpack: 0,
+                        dimm1_dqs_rttpark: 0,
+                        dram_drv: 34,
+                        ck_odt_a: 0,
+                        cs_odt_a: 0,
+                        ca_odt_a: 0,
+                        ck_odt_b: 40,
+                        cs_odt_b: 40,
+                        ca_odt_b: 60,
+                        p_odt: 53,
+                        dq_drv: 40,
+                        alert_pullup: 80,
+                        ca_drv: 40,
+                        phy_vref: 45,
+                        dq_vref: 45,
+                        ca_vref: 63,
+                        cs_vref: 56,
+                        d_ca_vref: 48,
+                        d_cs_vref: 58,
+                        rx_dfe: 1,
+                        tx_dfe: 1
+                      }
+                    },
+                    {
+                      header: {
+                        total_size: 12,
+                        target_memclk: 3200,
+                        dimm_slots_per_channel: 1,
+                        dimm0_rank_bitmap: 4,
+                        dimm1_rank_bitmap: 1,
+                        sdram_io_width_bitmap: 2
+                      },
+                      payload: {
+                        total_size: 124,
+                        ca_timing_mode: 1,
+                        dimm0_rttnomwr: 0,
+                        dimm0_rttnomrd: 40,
+                        dimm0_rttwr: 120,
+                        dimm0_rttpack: 40,
+                        dimm0_dqs_rttpark: 60,
+                        dimm1_rttnomwr: 0,
+                        dimm1_rttnomrd: 0,
+                        dimm1_rttwr: 0,
+                        dimm1_rttpack: 0,
+                        dimm1_dqs_rttpark: 0,
+                        dram_drv: 34,
+                        ck_odt_a: 0,
+                        cs_odt_a: 0,
+                        ca_odt_a: 0,
+                        ck_odt_b: 40,
+                        cs_odt_b: 40,
+                        ca_odt_b: 60,
+                        p_odt: 53,
+                        dq_drv: 40,
+                        alert_pullup: 80,
+                        ca_drv: 40,
+                        phy_vref: 45,
+                        dq_vref: 45,
+                        ca_vref: 63,
+                        cs_vref: 56,
+                        d_ca_vref: 48,
+                        d_cs_vref: 58,
+                        rx_dfe: 1,
+                        tx_dfe: 1
+                      }
+                    }
+                  ]
+                },
+                {
+                  header: {
+                    group_id: 5892,
+                    entry_id: 137,
                     instance_id: 388,
                     context_type: "Struct",
                     context_format: "Raw",
@@ -3261,6 +3356,49 @@
                         ca_odt_b: 60,
                         p_odt: 53,
                         dq_drv: 34,
+                        alert_pullup: 80,
+                        ca_drv: 40,
+                        phy_vref: 45,
+                        dq_vref: 45,
+                        ca_vref: 63,
+                        cs_vref: 56,
+                        d_ca_vref: 48,
+                        d_cs_vref: 58,
+                        rx_dfe: 1,
+                        tx_dfe: 1
+                      }
+                    },
+                    {
+                      header: {
+                        total_size: 12,
+                        target_memclk: 3200,
+                        dimm_slots_per_channel: 1,
+                        dimm0_rank_bitmap: 4,
+                        dimm1_rank_bitmap: 1,
+                        sdram_io_width_bitmap: 2
+                      },
+                      payload: {
+                        total_size: 124,
+                        ca_timing_mode: 1,
+                        dimm0_rttnomwr: 0,
+                        dimm0_rttnomrd: 40,
+                        dimm0_rttwr: 120,
+                        dimm0_rttpack: 34,
+                        dimm0_dqs_rttpark: 40,
+                        dimm1_rttnomwr: 0,
+                        dimm1_rttnomrd: 0,
+                        dimm1_rttwr: 0,
+                        dimm1_rttpack: 0,
+                        dimm1_dqs_rttpark: 0,
+                        dram_drv: 34,
+                        ck_odt_a: 0,
+                        cs_odt_a: 0,
+                        ca_odt_a: 0,
+                        ck_odt_b: 40,
+                        cs_odt_b: 40,
+                        ca_odt_b: 60,
+                        p_odt: 60,
+                        dq_drv: 30,
                         alert_pullup: 80,
                         ca_drv: 40,
                         phy_vref: 45,

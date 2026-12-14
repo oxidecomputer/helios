@@ -4,16 +4,16 @@ app = "milan-gimlet-b-1.0.0.l.toml"
 
 [cosmo]
 efs = "turin-cosmo-a.efs.json5"
-app = "turin-cosmo-1.0.0.a.toml"
+app = "turin-cosmo-1.0.0.c.toml"
 
 [cosmo-mbist]
-app = "turin-cosmo-1.0.0.a-mbist.toml"
+app = "turin-cosmo-1.0.0.c-mbist.toml"
 feature = "mbist"
 
 [cosmo-mbist-noaggr]
-app = "turin-cosmo-1.0.0.a-mbist-noaggr.toml"
+app = "turin-cosmo-1.0.0.c-mbist-noaggr.toml"
 feature = "mbist"
 
 [metro]
-app = "turin-metro-1.0.0.a.toml"
+app = "turin-metro-1.0.0.c.toml"
 
