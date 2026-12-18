@@ -23,17 +23,20 @@ site_sh = true
 
 [project.pinprick]
 github = "oxidecomputer/pinprick"
+rev = "beab67cab00dfe70a89eb3ab9a00ce9836c62d47"
 use_ssh = false
 cargo_build = true
 
 [project.phbl]
 github = "oxidecomputer/phbl"
+rev = "e8744eac7850fcd33222663db9a4b344b0243c82"
 use_ssh = false
 cargo_toolchain = true
 auto_update = true
 
 [project.image-builder]
 github = "illumos/image-builder"
+rev = "5b83ae76077e9290b3355ece6c3a9476545d8a9b"
 use_ssh = false
 cargo_build = true
 use_debug = true
@@ -41,12 +44,14 @@ auto_update = true
 
 [project.bootserver]
 github = "oxidecomputer/boot-image-tools"
+rev = "ee31a3f43bcb2d02de3e4b017d4d51f3beb99858"
 use_ssh = false
 cargo_build = true
 auto_update = true
 
 [project.amd-host-image-builder]
 github = "oxidecomputer/amd-host-image-builder"
+rev = "dd68404aa16ccdd1e7b7667eca79d6c39681548a"
 use_ssh = false
 cargo_build = true
 use_debug = true
@@ -62,6 +67,7 @@ to_branch = "main"
 
 [project.dmar-report]
 github = "oxidecomputer/dmar-report"
+rev = "f9948240a61b9dc6e4ba91a1ab40ff4bec335f0f"
 use_ssh = false
 cargo_build = true
 auto_update = true
@@ -84,12 +90,14 @@ auto_update = true
 
 [project.amd-firmware]
 github = "oxidecomputer/amd-firmware"
+rev = "9ba84b9dc94ca7c31afe1a1f3946e14345f3cfb2"
 use_ssh = true
 auto_update = true
 unless_env = "OXIDE_STAFF"
 
 [project.pilot]
 github = "oxidecomputer/pilot"
+rev = "642f7956f7bcb32cfcfa8b50ec6673d5bc607fb3"
 use_ssh = true
 cargo_build = true
 auto_update = true
